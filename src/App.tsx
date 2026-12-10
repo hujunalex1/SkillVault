@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Layers,
   Moon,
@@ -29,7 +29,7 @@ import {
   type SkillItem,
 } from './data/skills';
 
-const SkillDetailDrawer = lazy(() => import('./components/SkillDetailDrawer'));
+import SkillDetailDrawer from './components/SkillDetailDrawer';
 
 type CategoryFilter = 'all' | SkillCategoryId;
 
@@ -357,15 +357,11 @@ export default function App() {
         </div>
       </footer>
 
-      {selectedSkill && (
-        <Suspense fallback={null}>
-          <SkillDetailDrawer
-            skill={selectedSkill}
-            open={drawerOpen}
-            onOpenChange={setDrawerOpen}
-          />
-        </Suspense>
-      )}
+      <SkillDetailDrawer
+        skill={selectedSkill}
+        open={drawerOpen}
+        onOpenChange={setDrawerOpen}
+      />
     </div>
   );
 }
