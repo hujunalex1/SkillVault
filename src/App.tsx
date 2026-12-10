@@ -143,9 +143,9 @@ export default function App() {
               共 {INSTALLED_SKILLS.length} 个自装 Skill
             </Badge>
             <Button
-              variant="ghost"
+              variant="soft"
               size="icon-sm"
-              className="min-h-11 min-w-11 sm:min-h-0 sm:min-w-0"
+              className="min-h-11 min-w-11 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0 sm:min-w-0"
               aria-label={isDark ? '切换到浅色模式' : '切换到深色模式'}
               onClick={() => setTheme(isDark ? 'light' : 'dark')}
             >
@@ -175,8 +175,13 @@ export default function App() {
         </BackgroundPattern>
       </section>
 
-      {/* Main Content */}
-      <main className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
+      {/* Main Content on subtle dotted canvas so glass cards refract cleanly */}
+      <BackgroundPattern
+        variant="dots"
+        cellSize={22}
+        className="bg-background-subtle"
+      >
+        <main className="mx-auto max-w-6xl space-y-6 px-4 py-6 sm:px-6 sm:py-8">
         {/* Search & Category Controls */}
         <section aria-label="检索与分类筛选" className="space-y-4">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -207,9 +212,9 @@ export default function App() {
               </span>
               {(query || activeCategory !== 'all') && (
                 <Button
-                  variant="ghost"
+                  variant="soft"
                   size="sm"
-                  className="min-h-11 sm:min-h-0"
+                  className="min-h-11 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0"
                   onClick={resetFilters}
                 >
                   <RotateCcw className="size-3.5" />
@@ -264,9 +269,9 @@ export default function App() {
               return (
                 <Card
                   key={skill.id}
-                  frame="solid"
-                  className="group relative transition-[border-color,box-shadow] focus-within:ring-2 focus-within:ring-ring hover:border-border-strong hover:shadow-md"
-                  contentProps={{ className: 'flex h-full flex-col justify-between' }}
+                  frame="glass"
+                  className="group relative border-border bg-background-soft backdrop-blur-md transition-[border-color,box-shadow] focus-within:ring-2 focus-within:ring-ring hover:border-border-strong hover:shadow-md dark:border-white/15 dark:bg-white/10"
+                  contentProps={{ className: 'flex h-full flex-col justify-between bg-background/90 backdrop-blur-sm' }}
                 >
                   <CardHeader className="space-y-3">
                     <div className="flex items-center justify-between gap-2">
@@ -307,9 +312,9 @@ export default function App() {
                     <span className="text-xs text-foreground-subtle">查看详情</span>
                     <CopyButton
                       value={skill.name}
-                      variant="ghost"
+                      variant="soft"
                       size="icon-sm"
-                      className="relative z-10 min-h-11 min-w-11 shrink-0 sm:min-h-0 sm:min-w-0"
+                      className="relative z-10 min-h-11 min-w-11 shrink-0 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0 sm:min-w-0"
                       label={`复制 ${skill.name}`}
                       copiedLabel="已复制"
                     />
@@ -328,9 +333,9 @@ export default function App() {
               试试换一个关键词（如 UI、动效、测试、OSS），或者清空当前分类筛选。
             </p>
             <Button
-              variant="outline"
+              variant="soft"
               size="sm"
-              className="mt-4 min-h-11 sm:min-h-0"
+              className="mt-4 min-h-11 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0"
               onClick={resetFilters}
             >
               <RotateCcw className="size-3.5" />
@@ -338,7 +343,8 @@ export default function App() {
             </Button>
           </div>
         )}
-      </main>
+        </main>
+      </BackgroundPattern>
 
       {/* Footer */}
       <footer className="mt-8 border-t border-border-muted">

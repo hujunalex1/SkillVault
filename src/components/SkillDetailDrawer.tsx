@@ -72,11 +72,11 @@ export default function SkillDetailDrawer({
                   </p>
                   <CopyButton
                     value={skill.triggerExample}
-                    variant="ghost"
+                    variant="soft"
                     size="icon-sm"
                     label="复制触发示例"
                     copiedLabel="已复制"
-                    className="min-h-11 min-w-11 shrink-0 sm:min-h-0 sm:min-w-0"
+                    className="min-h-11 min-w-11 shrink-0 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0 sm:min-w-0"
                   />
                 </div>
               </section>
@@ -107,13 +107,13 @@ export default function SkillDetailDrawer({
                 size="sm"
                 copiedLabel="已复制调用前缀"
                 icon={<Terminal className="size-3.5" />}
-                className="min-h-11 sm:min-h-0"
+                className="min-h-11 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0"
               >
                 复制调用前缀
               </CopyButton>
               <DrawerClose
-                className="min-h-11 sm:min-h-0"
-                render={<Button variant="outline" size="sm" />}
+                className="min-h-11 border border-border-muted bg-background-soft backdrop-blur-md sm:min-h-0"
+                render={<Button variant="soft" size="sm" />}
               >
                 关闭
               </DrawerClose>
