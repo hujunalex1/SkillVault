@@ -129,7 +129,7 @@ export default function App() {
               <Layers className="size-4" />
             </div>
             <div className="flex min-w-0 items-baseline gap-2">
-              <span className="truncate text-sm font-semibold tracking-tight text-foreground-intense">
+              <span className="font-display truncate text-base text-foreground-intense">
                 Skill Vault
               </span>
               <span className="hidden text-xs text-foreground-muted sm:inline">
@@ -164,7 +164,7 @@ export default function App() {
         >
           <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-11">
             <div className="max-w-2xl space-y-2.5">
-              <h1 className="text-balance text-2xl font-semibold tracking-tight text-foreground-intense sm:text-4xl">
+              <h1 className="font-display text-balance text-3xl text-foreground-intense sm:text-5xl">
                 已安装的自定义 Skill 清单
               </h1>
               <p className="text-sm leading-relaxed text-foreground-muted sm:text-base">
@@ -288,7 +288,7 @@ export default function App() {
                     <div className="space-y-1.5">
                       <CardTitle
                         render={<h2 />}
-                        className="text-base font-semibold tracking-tight text-foreground-intense"
+                        className="font-display text-lg text-foreground-intense"
                       >
                         <button
                           type="button"
@@ -326,7 +326,7 @@ export default function App() {
         ) : (
           <div className="flex flex-col items-center justify-center rounded-lg border border-dashed border-border-strong bg-background-subtle px-6 py-16 text-center">
             <Search className="mb-3 size-8 text-foreground-subtle" />
-            <h2 className="text-lg font-semibold tracking-tight text-foreground-intense">
+            <h2 className="font-display text-xl text-foreground-intense">
               没有找到匹配的 Skill
             </h2>
             <p className="mt-1 max-w-sm text-xs text-foreground-muted">

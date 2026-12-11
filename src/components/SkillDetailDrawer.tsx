@@ -45,7 +45,7 @@ export default function SkillDetailDrawer({
                   {skill.subGroup}
                 </Badge>
               </div>
-              <DrawerTitle className="text-lg font-semibold tracking-tight text-foreground-intense break-all sm:text-xl">
+              <DrawerTitle className="font-display text-xl text-foreground-intense break-all sm:text-2xl">
                 {skill.name}
               </DrawerTitle>
               <DrawerDescription className="text-xs leading-relaxed text-foreground-muted sm:text-sm">

@@ -31,3 +31,18 @@
     appearance: none;
   }
 }
+
+@layer utilities {
+  .font-display {
+    font-family:
+      'smiley-sans',
+      'SmileySans-Oblique',
+      var(--font-sans),
+      -apple-system,
+      BlinkMacSystemFont,
+      'PingFang SC',
+      sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+}
