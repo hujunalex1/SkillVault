@@ -45,4 +45,19 @@
     font-weight: 400;
     letter-spacing: 0.02em;
   }
+
+  .font-skill-title {
+    font-family:
+      'Geist Sans',
+      'Geist',
+      'Plus Jakarta Sans',
+      'Inter',
+      -apple-system,
+      BlinkMacSystemFont,
+      'PingFang SC',
+      sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
 }

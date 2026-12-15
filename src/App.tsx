@@ -288,7 +288,7 @@ export default function App() {
                     <div className="space-y-1.5">
                       <CardTitle
                         render={<h2 />}
-                        className="font-display text-lg text-foreground-intense"
+                        className="font-skill-title text-[19px] leading-snug text-foreground-intense"
                       >
                         <button
                           type="button"
